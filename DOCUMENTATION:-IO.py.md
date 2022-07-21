@@ -5,7 +5,7 @@
 ***Reads file at path and returns data according to setting***
 ___
 
-**Parameters:**
+**Parameters**
 - `path`: (string) Path to the file.
 - `settings`: (string) Read settings for the file.
   - `'r'`: (string) Reads and returns the file content as string.
@@ -18,7 +18,7 @@ ___
 ***Writes to file at path according to settings***
 ___
 
-**Parameters:**
+**Parameters**
 
 - `path`: (string) Path to the file.
 - `settings`: (string) Write settings for the file.
