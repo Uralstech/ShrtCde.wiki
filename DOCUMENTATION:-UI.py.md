@@ -1,5 +1,5 @@
 # UI.py
-***Module for GUI-making with [Tkinter](https://docs.python.org/3/library/tkinter.html).***
+***Module for GUI-making with [Tkinter](https://docs.python.org/3/library/tkinter.html)***
 
 ## **mkRoot()**
 ***Creates a Tkinter window and returns the Tk / Toplevel object***
