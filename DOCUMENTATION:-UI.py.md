@@ -5,7 +5,7 @@
 ***Creates a Tkinter window and returns the Tk / Toplevel object***
 ___
 
-**Parameters:**
+**Parameters**
 - `title`: (string) Title for the window.
 - `size`: (string) Size of the window (widthxheight).
 - `image`: (string) Path to image icon for the window (PNG).
@@ -19,4 +19,85 @@ ___
   - `'y'`: (string) Makes Y axis of the window non-resizable.
   - `'xy'`: (string) Makes both X and Y axis of the window non-resizable.
 - `bg`: (string) Background color of the window.
+___
+
+## **mkFont()**
+***Creates and returns a Tkinter font object***
+___
+**Parameters**
+
+- `family`: (string) Font family for the font object.
+- `size`: (integer) Size for the font object.
+- `weight`: (string) Weight setting for the font object.
+  - `'normal'`: (string) Normal weight setting for the font object.
+  - `'bold'`: (string) Bold weight setting for the font object.
+- `slant`: (string) Slant setting for the font object.
+  - `'roman'`: (string) Normal slant setting for the font object.
+  - `'italic'`: (string) Italic slant setting for the font object.
+- `underline`: (integer) Underline setting for the font object.
+  - `0`: (integer) Removes underline setting for the font object.
+  - `1`: (integer) Adds underline setting for the font object.
+- `overstrike`: (integer) Overstrike setting for the font object.
+  - `0`: (integer) Removes overstrike setting for the font object.
+  - `1`: (integer) Adds overstrike setting for the font object.
+___
+
+## **mkMenu()**
+***Creates a menu for the tkinter window. Returns the menu and a list of sub-menus, if any***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to which the menu will be attached.
+- `command`: (dictionary) Dictionary with Name-Command pairs for the menu.
+  - Example:
+    - `{"foo" : bar}`
+      - Creates item 'foo' which calls 'bar', a predefined function.
+    - `{"cascade" : {"foo" : bar}}`
+      - Creates a cacade menu called 'cascade' with item 'foo' which calls 'bar'.
+    - `{"cascade" : {"foo" : bar, 0:0, "quit" : bar}}`
+      - Creates seperator at '0:0' item in 'cascade'.
+    - `{"cascade" : {("foo", "faa") : bar}}`
+      - Creates item 'foo' with accelerator 'faa' which calls 'bar'.
+        
+***Confused? Try this snippet:***
+
+```
+from ShrtCde.UI import *
+func = lambda: print("foo")
+
+root = mkRoot()
+mkMenu(root, {"foo" : func, "cascade" : {"foo" : func, 0:0, ("foo", "faa") : func}})
+root.mainloop()
+```
+___
+
+## **mkLabel()**
+***Creates and returns a Tkinter label. If image path is included, also returns image object***
+___
+**Parameters**
+
+        - `root`: (Tk, Toplevel) Window object to display the label on.
+        - `text`: (string) Text to display on the label.
+        - `image`: (string) Path to an image to display on the label.
+        - NOTE: Only use text OR image. Both cannot be used.
+
+**KWARGS**
+
+- `width`: (float) Width of the label.
+- `height`: (float) Height of the label.
+- `imgwidth`: (float) Width of the label's image.
+- `imgheight`: (float) Height of the label's image.
+- `font`: (tkinter font) Font for the label's text.
+- `border`: (float) Size of the label's border.
+- `relief`: (string) Relief setting of the label. See [***TKinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `fg`: (string) Color of the label's foreground.
+- `bg`: (string) Color of the label's background.
+- `hlcolor`: (string) Color of the label's highlight.
+- `hlsize`: (float) Size of the label's highlight.
 ___
