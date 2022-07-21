@@ -19,8 +19,3 @@ Check the documentation page on the modules you have doubts on.
 
 ## Before you download
 **ShrtCde is still in _Alpha_**. That means any code you write with one version may not work with the next one.
-
-## Links
-- [***ShrtCde PyPI page***](https://pypi.org/project/ShrtCde/)
-- [***PIP Documentation***](https://pip.pypa.io/en/stable/)
-- [***PIP Installation***](https://pip.pypa.io/en/stable/installation/)
