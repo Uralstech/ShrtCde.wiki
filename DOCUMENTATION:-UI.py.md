@@ -164,3 +164,42 @@ ___
 - `activefg`: (string) Color of the button's foreground when active.
 - `activebg`: (string) Color of the button's background when active.
 ___
+
+## **mkRadiobutton()**
+***Creates and returns a Tkinter radio button. If image path is included, also returns image object***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the radio button on.
+- `variable`: (StringVar, IntVar, DoubleVar, BooleanVar) The var which will be manipulated by the radio button.
+- `value`: (Any) The value assigned to the radio button.
+- `text`: (string) Text to display on the radio button.
+- `image`: (string) Path to an image to display on the radio button.
+- NOTE: Only use text OR image. Both cannot be used.
+
+**KWARGS**
+
+- `indicator`: (integer) Indicator value of the radio button.
+  - `0`
+  - `1`
+- `default`: (string) Default selected option of the radio button.
+- `function`: (function) Function to assign to the radio button.
+- `width`: (float) Width of the radio button.
+- `height`: (float) Height of the radio button.
+- `imgwidth`: (float) Width of the radio button's image.
+- `imgheight`: (float) Height of the radio button's image.
+- `font`: (Tkinter font) Font for the radio button's text.
+- `border`: (float) Size of the radio button's border.
+- `relief`: (string) Relief setting of the radio button. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `fg`: (string) Color of the radio button's foreground.
+- `bg`: (string) Color of the radio button's background.
+- `activefg`: (string) Color of the radio button's foreground when active.
+- `activebg`: (string) Color of the radio button's background when active.
+- `selectbg`: (string) Color of the radio button's background when selected.
+___
