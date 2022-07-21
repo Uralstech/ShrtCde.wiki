@@ -43,7 +43,7 @@ ___
 ___
 
 ## **mkMenu()**
-***Creates a menu for the tkinter window. Returns the menu and a list of sub-menus, if any***
+***Creates a menu for the Tkinter window. Returns the menu and a list of sub-menus, if any***
 ___
 **Parameters**
 
@@ -89,7 +89,7 @@ ___
 - `imgheight`: (float) Height of the label's image.
 - `font`: (tkinter font) Font for the label's text.
 - `border`: (float) Size of the label's border.
-- `relief`: (string) Relief setting of the label. See [***TKinter manual***](https://docs.python.org/3/library/tkinter.html).
+- `relief`: (string) Relief setting of the label. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
   - `'raised'`
   - `'sunken'`
   - `'flat'`
