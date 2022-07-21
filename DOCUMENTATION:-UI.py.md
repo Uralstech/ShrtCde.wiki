@@ -4,14 +4,15 @@
 ## **mkRoot()**
 ***Creates a Tkinter window and returns the Tk / Toplevel object***
 ___
-
 **Parameters**
+
 - `title`: (string) Title for the window.
 - `size`: (string) Size of the window (widthxheight).
 - `image`: (string) Path to image icon for the window (PNG).
 - `mktoplevel`: (Tk window) If not None, function will return a Toplevel window; Otherwise a Tk window.
 
 **KWARGS**
+
 - `minsize`: (string) Minimum size for the window (widthxheight)
 - `maxsize`: (string) Maximum size for the window (widthxheight)
 - `resizable`: (string) Resize settings for the window.
@@ -76,10 +77,10 @@ ___
 ___
 **Parameters**
 
-        - `root`: (Tk, Toplevel) Window object to display the label on.
-        - `text`: (string) Text to display on the label.
-        - `image`: (string) Path to an image to display on the label.
-        - NOTE: Only use text OR image. Both cannot be used.
+- `root`: (Tk, Toplevel) Window object to display the label on.
+- `text`: (string) Text to display on the label.
+- `image`: (string) Path to an image to display on the label.
+- NOTE: Only use text OR image. Both cannot be used.
 
 **KWARGS**
 
@@ -100,4 +101,66 @@ ___
 - `bg`: (string) Color of the label's background.
 - `hlcolor`: (string) Color of the label's highlight.
 - `hlsize`: (float) Size of the label's highlight.
+___
+
+## **mkText()**
+***Creates and returns a Tkinter text widget***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the Text object on.
+
+**KWARGS**
+
+- `default`: (string) Default text for the Text object.
+- `width`: (float) Width of the Text object.
+- `height`: (float) Height of the Text object.
+- `font`: (Tkinter font) Font for the Text object's text.
+- `border`: (float) Size of the Text object's border.
+- `relief`: (string) Relief setting of the Text object. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `cursorwidth`: (float) Width of the Text object's cursor.
+- `cursorfg`: (string) Color of the Text object's cursor.
+- `fg`: (string) Color of the Text object's foreground.
+- `bg`: (string) Color of the Text object's background.
+- `hlcolor`: (string) Color of the Text object's highlight.
+- `activehlcolor`: (string) Color of the Text object's highlight when active.
+- `hlsize`: (float) Size of the Text object's highlight.
+___
+
+## **mkButton()**
+***Creates and returns a Tkinter button. If image path is included, also returns image object***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the button on.
+- `text`: (string) Text to display on the button.
+- `image`: (string) Path to an image to display on the button.
+- NOTE: Only use text OR image. Both cannot be used.
+
+**KWARGS**
+
+- `function`: (function) Function to assign to the button.
+- `width`: (float) Width of the button.
+- `height`: (float) Height of the button.
+- `imgwidth`: (float) Width of the button's image.
+- `imgheight`: (float) Height of the button's image.
+- `font`: (Tkinter font) Font for the button's text.
+- `border`: (float) Size of the button's border.
+- `relief`: (string) Relief setting of the button. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `fg`: (string) Color of the button's foreground.
+- `bg`: (string) Color of the button's background.
+- `activefg`: (string) Color of the button's foreground when active.
+- `activebg`: (string) Color of the button's background when active.
 ___
