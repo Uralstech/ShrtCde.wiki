@@ -1,3 +1,7 @@
 ___
-
 ### Links
+- [***ShrtCde PyPI page***](https://pypi.org/project/ShrtCde/)
+- [***PIP Documentation***](https://pip.pypa.io/en/stable/)
+- [***PIP Installation***](https://pip.pypa.io/en/stable/installation/)
+
+___
