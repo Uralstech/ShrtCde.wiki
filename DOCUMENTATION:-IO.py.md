@@ -1,12 +1,13 @@
 # IO.py
 
-## Summary
-A module for reading/writing files.
+### **Module for reading/writing files.**
+
 
 ## Functions
 
 ### **readf()**
 ***Reads file at path and returns data according to setting***
+___
 
 **Parameters:**
 - `path`: (string) Path to the file.
@@ -15,9 +16,11 @@ A module for reading/writing files.
   - `'rl'`: (string) Reads and returns first line of the file as string.
   - `'rls'`: (string) Reads and returns the file content as list.
 - `encoding`: (string) Encoding to use when opening the file.
+___
 
 ### **writef()**
 ***Writes to file at path according to settings***
+___
 
 **Parameters:**
 
@@ -27,10 +30,13 @@ A module for reading/writing files.
   - `'a'`: (string) Adds data to the file, without changing existing data.
   - `'x'`: (string) Creates a new file and writes data. Only works if no file with the same name exists at path.
 - ``encoding``: (string) Encoding to use when opening the file.
+___
 
 ### **findf()**
 ***Checks if file at path exists. Returns True if it does; otherwise False***
+___
 
 **Parameters**
 
 - `path`: (string) Path to the file.
+___
