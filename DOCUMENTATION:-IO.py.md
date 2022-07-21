@@ -1,6 +1,5 @@
 # IO.py
-
-### **Module for reading/writing files.**
+***Module for reading/writing files.***
 
 ## **readf()**
 ***Reads file at path and returns data according to setting***
