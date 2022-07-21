@@ -2,10 +2,7 @@
 
 ### **Module for reading/writing files.**
 
-
-## Functions
-
-### **readf()**
+## **readf()**
 ***Reads file at path and returns data according to setting***
 ___
 
@@ -18,7 +15,7 @@ ___
 - `encoding`: (string) Encoding to use when opening the file.
 ___
 
-### **writef()**
+## **writef()**
 ***Writes to file at path according to settings***
 ___
 
@@ -32,7 +29,7 @@ ___
 - ``encoding``: (string) Encoding to use when opening the file.
 ___
 
-### **findf()**
+## **findf()**
 ***Checks if file at path exists. Returns True if it does; otherwise False***
 ___
 
