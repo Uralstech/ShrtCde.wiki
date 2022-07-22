@@ -280,8 +280,8 @@ ___
 - `start`: (integer, float) Start position of the scale.
 - `end`: (integer, float) End position of the scale.
 - `orient`: (string) Orientation of the scale.
-    - `'horizontal'` or Tkinter constant ``HORIZONTAL``: (string) Sets scale to horizontal orientation.
-    - `'vertical'` or Tkinter constant ``VERTICAL``: (string) Sets scale to vertical orientation.
+  - `'horizontal'` or Tkinter constant ``HORIZONTAL``: (string) Sets scale to horizontal orientation.
+  - `'vertical'` or Tkinter constant ``VERTICAL``: (string) Sets scale to vertical orientation.
 
 **KWARGS**
 
@@ -293,12 +293,12 @@ ___
 - `font`: (Tkinter font) Font for the scale's text.
 - `border`: (float) Size of the scale's border.
 - `relief`: (string) Relief setting of the scale. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
-        - `'raised'`
-        - `'sunken'`
-        - `'flat'`
-        - `'ridge'`
-        - `'solid'`
-        - `'groove'`
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
 - `troughcolor`: (string) Color of the scale's trough.
 - `fg`: (string) Color of the scale's foreground.
 - `bg`: (string) Color of the scale's background.
