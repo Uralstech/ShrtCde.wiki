@@ -238,3 +238,35 @@ ___
 - `hlcolor`: (string) Color of the dropdown's highlight.
 - `hlsize`: (float) Size of the dropdown's highlight.
 ___
+
+## **mkEntry()**
+***Creates and returns a Tkinter entry with StringVar***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the Text object on.
+
+**KWARGS**
+
+- `default`: (string) Default text for the entry.
+- `show`: (string) Character to show in place of actual entered characters in the entry.
+  - Example:
+    - `show='*'`: Every character entered in the entry will be replaced with the *.
+- `width`: (float) Width of the entry.
+- `font`: (Tkinter font) Font for the entry's text.
+- `border`: (float) Size of the entry's border.
+- `relief`: (string) Relief setting of the entry. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `cursorwidth`: (float) Width of the entry's cursor.
+- `cursorfg`: (string) Color of the entry's cursor.
+- `fg`: (string) Color of the entry's foreground.
+- `bg`: (string) Color of the entry's background.
+- `hlcolor`: (string) Color of the entry's highlight.
+- `activehlcolor`: (string) Color of the entry's highlight when active.
+- `hlsize`: (float) Size of the entry's highlight.
+___
