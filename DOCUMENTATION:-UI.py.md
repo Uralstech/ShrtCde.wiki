@@ -57,7 +57,7 @@ ___
       - Creates a cacade menu called 'cascade' with item 'foo' which calls 'bar'.
     - `{"cascade" : {"foo" : bar, 0:0, "quit" : bar}}`
       - Creates seperator at '0:0' item in 'cascade'.
-        - NOTE: Key for item '0:0' can be any INTEGER.
+        - NOTE: Key for item '0:0' can be any ***INTEGER***.
     - `{"cascade" : {("foo", "faa") : bar}}`
       - Creates item 'foo' with accelerator 'faa' which calls 'bar'.
         
