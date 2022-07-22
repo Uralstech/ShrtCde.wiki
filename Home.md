@@ -16,6 +16,3 @@ There! You should now have the latest version of ShrtCde installed on your compu
 
 ## How do I use ShrtCde?
 Check the documentation page on the modules you have doubts on.
-
-## Before you download
-**ShrtCde is still in _Alpha_**. That means any code you write with one version may not work with the next one.
