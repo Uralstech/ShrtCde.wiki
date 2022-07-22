@@ -203,3 +203,38 @@ ___
 - `activebg`: (string) Color of the radio button's background when active.
 - `selectbg`: (string) Color of the radio button's background when selected.
 ___
+
+## **mkDropdown()**
+***Creates and returns a Tkinter dropdown with StringVar / IntVar / DoubleVar / BooleanVar***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the dropdown on.
+- `options`: (list, tuple) Options for the dropdown.
+
+**KWARGS**
+
+- `vartype`: (string, integer, float) Object to tell the function what type of var to return.
+  - `None`, string: Tells function to return StringVar.
+  - integer: Tells function to return IntVar.
+  - float: Tells function to return FloatVar.
+  - `'BOOL'`: (string) Tells function to return BooleanVar.
+- `function`: (function) Function to assign to the dropdown.
+- `width`: (float) Width of the dropdown.
+- `height`: (float) Height of the dropdown.
+- `font`: (Tkinter font) Font for the dropdown's text.
+- `border`: (float) Size of the dropdown's border.
+- `relief`: (string) Relief setting of the dropdown. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+  - `'raised'`
+  - `'sunken'`
+  - `'flat'`
+  - `'ridge'`
+  - `'solid'`
+  - `'groove'`
+- `fg`: (string) Color of the dropdown's foreground.
+- `bg`: (string) Color of the dropdown's background.
+- `activefg`: (string) Color of the dropdown's foreground when active.
+- `activebg`: (string) Color of the dropdown's background when active.
+- `hlcolor`: (string) Color of the dropdown's highlight.
+- `hlsize`: (float) Size of the dropdown's highlight.
+___
