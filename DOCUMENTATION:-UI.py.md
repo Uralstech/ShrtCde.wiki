@@ -270,3 +270,39 @@ ___
 - `activehlcolor`: (string) Color of the entry's highlight when active.
 - `hlsize`: (float) Size of the entry's highlight.
 ___
+
+## **mkScale()**
+***Creates and returns a Tkinter scale widget***
+___
+**Parameters**
+
+- `root`: (Tk, Toplevel) Window object to display the scale on.
+- `start`: (integer, float) Start position of the scale.
+- `end`: (integer, float) End position of the scale.
+- `orient`: (string) Orientation of the scale.
+    - `'horizontal'` or Tkinter constant ``HORIZONTAL``: (string) Sets scale to horizontal orientation.
+    - `'vertical'` or Tkinter constant ``VERTICAL``: (string) Sets scale to vertical orientation.
+
+**KWARGS**
+
+- `default`: (integer, float) Default position of the scale.
+- `text`: (string) Text to show near the scale, depending on orientation.
+- `mindist`: (integer, float) Minimum distance the scale can travel.
+- `width`: (float) Width of the scale.
+- `length`: (float) Length of the scale.
+- `font`: (Tkinter font) Font for the scale's text.
+- `border`: (float) Size of the scale's border.
+- `relief`: (string) Relief setting of the scale. See [***Tkinter manual***](https://docs.python.org/3/library/tkinter.html).
+        - `'raised'`
+        - `'sunken'`
+        - `'flat'`
+        - `'ridge'`
+        - `'solid'`
+        - `'groove'`
+- `troughcolor`: (string) Color of the scale's trough.
+- `fg`: (string) Color of the scale's foreground.
+- `bg`: (string) Color of the scale's background.
+- `activefg`: (string) Color of the scale's foreground when active.
+- `hlcolor`: (string) Color of the scale's highlight.
+- `hlsize`: (float) Size of the scale's highlight.
+___
